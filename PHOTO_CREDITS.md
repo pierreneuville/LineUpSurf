@@ -105,3 +105,12 @@ If new photos cannot be legally re-used and independently traced to an owner, do
 - Asset: `images/ride-the-future-wavepool-2026-licensed-archive.webp`
 - Adaptation: resized/re-encoded as WebP, no crop or scene retouching
 - **Archive warning:** this is a 2025 wavepool photo, **NOT** a Ride The Future 2026 entry or official competition photograph.
+
+## mavericks-thanksgiving-2026
+
+- Photo: Mavericks Surf Contest, California, 2010-02-13
+- Photographer: Shalom Jacobovitz
+- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Original: https://commons.wikimedia.org/wiki/File:Mavericks_Surf_Contest_2010b.jpg
+- Intended asset: `images/mavericks-thanksgiving-2026-licensed-archive.webp`
+- Archive qualification: not the November 2026 session. Resize and WebP conversion only, retain CC BY-SA 3.0.
