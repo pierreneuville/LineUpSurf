@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "slug": "mavericks-thanksgiving-2026",
+  "status": "published",
+  "publishedAt": "2026-12-01",
+  "eventAt": "2026-11-25",
+  "category": "waves",
+  "location": "Mavericks, California, USA",
+  "editorialScore": 85,
+  "sources": [
+    {
+      "label": "SURFER — Thanksgiving swell and surfer testimony",
+      "url": "https://www.surfer.com/news/30-foot-perfect-mavericks-surfers-thanksgiving-swell-photos"
+    },
+    {
+      "label": "SFGATE — Mavericks swell coverage",
+      "url": "https://www.sfgate.com/bayarea/article/mavericks-king-tide-22550499.php"
+    }
+  ],
+  "image": {
+    "path": "images/mavericks-thanksgiving-2026-licensed-archive.webp",
+    "credit": "Shalom Jacobovitz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mavericks_Surf_Contest_2010b.jpg",
+    "alt": {
+      "fr": "Photo d’archive du surf de grosses vagues à Mavericks en 2010",
+      "en": "Archive photograph of big-wave surfing at Mavericks in 2010",
+      "es": "Foto de archivo de surf de olas grandes en Mavericks en 2010",
+      "pt": "Fotografia de arquivo de surf de ondas grandes em Mavericks em 2010"
+    },
+    "caption": {
+      "fr": "Mavericks, 13 février 2010. Photo d’archive, et non de la session de novembre 2026. Shalom Jacobovitz / CC BY-SA 3.0, Wikimedia Commons. Redimensionnée et convertie en WebP sous la même licence.",
+      "en": "Mavericks, February 13, 2010. Archive photograph, not the November 2026 session. Shalom Jacobovitz / CC BY-SA 3.0, Wikimedia Commons. Resized and converted to WebP under the same license.",
+      "es": "Mavericks, 13 de febrero de 2010. Foto de archivo, no de la sesión de noviembre de 2026. Shalom Jacobovitz / CC BY-SA 3.0, Wikimedia Commons. Redimensionada y convertida a WebP bajo la misma licencia.",
+      "pt": "Mavericks, 13 de fevereiro de 2010. Fotografia de arquivo, não da sessão de novembro de 2026. Shalom Jacobovitz / CC BY-SA 3.0, Wikimedia Commons. Redimensionada e convertida para WebP sob a mesma licença."
+    }
+  },
+  "translations": {
+    "fr": {
+      "title": "À Mavericks, Thanksgiving avait déjà commencé dans l’eau",
+      "dek": "Le 25 novembre, une grosse houle du Pacifique Nord a réveillé le célèbre spot californien.",
+      "body": [
+        "À la veille de Thanksgiving, Mavericks a offert une session qui rappelle pourquoi ce spot occupe une place à part dans le surf de grosses vagues. Le 25 novembre, la houle du Pacifique Nord a atteint la côte californienne. SURFER rapporte des vagues de l’ordre de neuf mètres et donne la parole à Luca Padua, qui était dans l’eau.",
+        "La taille ne raconte pourtant qu’une partie de l’histoire. À Mavericks, le relief sous-marin concentre l’énergie de la houle. Lire les séries et choisir son placement comptent autant que la capacité à prendre une grosse vague.",
+        "Pour les amateurs de surf, cette session vaut surtout le détour par les images et les témoignages. Elle ne constitue pas une invitation à se mettre à l’eau : ce spot exige une expérience spécifique et une organisation de sécurité adaptée."
+      ]
+    },
+    "en": {
+      "title": "Mavericks got its Thanksgiving swell a day early",
+      "dek": "A North Pacific swell brought serious surf to the California break on November 25.",
+      "body": [
+        "The day before Thanksgiving, Mavericks offered a reminder of what makes the California break such a distinctive big-wave venue. A North Pacific swell reached the coast on November 25. SURFER reported waves around 30 feet and included firsthand testimony from surfer Luca Padua.",
+        "Wave height is only one part of the picture. The underwater contours at Mavericks focus incoming swell energy, making positioning and reading sets every bit as important as the ability to ride a large wave.",
+        "For most surfers, the best way to appreciate this particular session is through the photographs and accounts of those who were there. It is not an invitation to paddle out: Mavericks demands specialized experience and appropriate safety arrangements."
+      ]
+    },
+    "es": {
+      "title": "Mavericks se adelantó a Acción de Gracias",
+      "dek": "Una potente marejada del Pacífico Norte llegó al conocido pico californiano el 25 de noviembre.",
+      "body": [
+        "La víspera de Acción de Gracias dejó una sesión que explica el lugar de Mavericks en el surf de olas grandes. El 25 de noviembre llegó a la costa de California una marejada del Pacífico Norte. SURFER habló de olas de unos nueve metros y recogió el testimonio directo del surfista Luca Padua.",
+        "Pero los metros no lo explican todo. El relieve submarino de Mavericks concentra la energía del oleaje. Saber leer las series y colocarse bien resulta tan importante como tener la capacidad de surfear una ola grande.",
+        "Para la mayoría de los surfistas, las imágenes y los relatos de quienes estuvieron allí son la mejor manera de disfrutar de esta sesión. No es una invitación a entrar al agua: Mavericks exige experiencia específica y medidas de seguridad adecuadas."
+      ]
+    },
+    "pt": {
+      "title": "Mavericks recebeu a ondulação antes do Dia de Ação de Graças",
+      "dek": "A 25 de novembro, uma forte ondulação do Pacífico Norte chegou ao conhecido pico californiano.",
+      "body": [
+        "Na véspera do Dia de Ação de Graças, Mavericks voltou a mostrar por que razão ocupa um lugar especial no surf de ondas grandes. A 25 de novembro, uma ondulação do Pacífico Norte chegou à costa da Califórnia. A SURFER referiu ondas na ordem dos nove metros e publicou o testemunho direto do surfista Luca Padua.",
+        "A altura das ondas não conta toda a história. O relevo submarino de Mavericks concentra a energia da ondulação. Saber ler as séries e escolher o posicionamento é tão importante como conseguir surfar uma onda grande.",
+        "Para a maioria dos surfistas, as imagens e os relatos de quem esteve no mar são a melhor forma de apreciar esta sessão. Não se trata de um convite para entrar na água: Mavericks exige experiência específica e condições de segurança adequadas."
+      ]
+    }
+  }
+}
