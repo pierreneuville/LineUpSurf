@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "slug": "pipe-masters-world-titles-2026",
+  "status": "published",
+  "publishedAt": "2026-12-21",
+  "eventAt": "2026-12-19",
+  "category": "competition",
+  "location": "Banzai Pipeline, Oʻahu, Hawaiʻi",
+  "editorialScore": 95,
+  "sources": [
+    {
+      "label": "World Surf League — official Finals Day recap, December 19",
+      "url": "https://www.youtube.com/watch?v=derVldGNAUc"
+    },
+    {
+      "label": "Reuters — world titles and Pipe Masters finals, December 19",
+      "url": "https://www.reuters.com/sports/brazils-medina-wins-fourth-world-title-hawaiis-pipeline-2026-12-19/"
+    },
+    {
+      "label": "Waves — Medina, Picklum and Fioravanti, December 20",
+      "url": "https://www.waves.com.br/noticias/competicao/ct/pipe-masters-medina-e-tetracampeao-mundial-2026-no-havai/"
+    }
+  ],
+  "image": {
+    "path": "images/pipe-masters-world-titles-2026-licensed-archive.webp",
+    "credit": "Mandolin Davis",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surfer_at_Banzai_Pipeline,_North_Shore_(Oahu).jpg",
+    "alt": {
+      "en": "Archive photograph of a surfer turning on a blue wave at Banzai Pipeline in 2007",
+      "fr": "Photo d’archive : un surfeur en plein virage sur une vague de Pipeline en 2007",
+      "es": "Foto de archivo de un surfista girando sobre una ola azul en Banzai Pipeline en 2007",
+      "pt": "Fotografia de arquivo de um surfista a fazer uma manobra numa onda de Pipeline em 2007"
+    },
+    "caption": {
+      "en": "Pipeline, 28 January 2007. Archive photograph of an unidentified surfer, not the 2026 finals or their competitors. Mandolin Davis / CC BY-SA 2.0, via Wikimedia Commons. Resized and converted to WebP under the same license, without cropping or retouching.",
+      "fr": "Pipeline, 28 janvier 2007. Photo d’archive d’un surfeur non identifié, sans rapport avec les finales ou les concurrents de 2026. Mandolin Davis / CC BY-SA 2.0, via Wikimedia Commons. Image redimensionnée et convertie en WebP sous la même licence, sans recadrage ni retouche.",
+      "es": "Pipeline, 28 de enero de 2007. Foto de archivo de un surfista sin identificar; no muestra las finales ni a los participantes de 2026. Mandolin Davis / CC BY-SA 2.0, vía Wikimedia Commons. Imagen redimensionada y convertida a WebP bajo la misma licencia, sin recorte ni retoque.",
+      "pt": "Pipeline, 28 de janeiro de 2007. Fotografia de arquivo de um surfista não identificado, sem relação com as finais ou os participantes de 2026. Mandolin Davis / CC BY-SA 2.0, via Wikimedia Commons. Imagem redimensionada e convertida para WebP sob a mesma licença, sem recorte nem retoque."
+    }
+  },
+  "translations": {
+    "fr": {
+      "title": "À Pipeline, trois bonnes raisons de se souvenir de 2026",
+      "dek": "Molly Picklum conserve son titre mondial, Gabriel Medina en décroche un quatrième et Leonardo Fioravanti tient enfin son Pipe Masters.",
+      "body": [
+        "On aurait pu résumer la dernière journée de la saison à deux noms. Le 19 décembre, sur le North Shore d’Oʻahu, Molly Picklum a battu Carissa Moore en finale du Pipe Masters. L’Australienne remporte son deuxième titre mondial consécutif, à l’occasion du premier sacre féminin décerné à Pipeline.",
+        "Gabriel Medina, lui, n’a pas eu besoin d’aller jusqu’en finale. Sa victoire en quarts face à Ethan Ewing lui a assuré un quatrième titre mondial, après ceux de 2014, 2018 et 2021.",
+        "Mais le plus beau dénouement de la journée appartient peut-être à Leonardo Fioravanti. Blessé au dos sur cette même vague en 2015 et déjà deux fois deuxième de l’épreuve, l’Italien s’est imposé face à Griffin Colapinto. À égalité à 15,10 points, il l’emporte grâce à sa meilleure vague. Voilà une victoire qui donne une autre saveur au retour de Pipeline comme dernière étape du circuit mondial."
+      ]
+    },
+    "en": {
+      "title": "Pipe had room for three winners",
+      "dek": "Picklum and Medina take the world crowns; Fioravanti finally gets his day at Pipeline.",
+      "body": [
+        "What a place to settle a season. On December 19, at the final stop of the Championship Tour on Oʻahu, Molly Picklum beat Carissa Moore in the Pipe Masters final. It was Picklum’s second consecutive world title, and the first women’s world championship decided at Pipeline.",
+        "The men's title was settled earlier. Gabriel Medina's quarterfinal win against Ethan Ewing put a fourth crown beyond anyone else's reach, adding to his championships in 2014, 2018 and 2021.",
+        "And then there was Leonardo Fioravanti. He injured his back at Pipe in 2015 and had twice finished second at the event. This time he and Griffin Colapinto both scored 15.10 in the final, with Fioravanti winning on the strength of his best individual wave. Two world champions and a first-time Pipe Master: three very different reasons to watch the replay."
+      ]
+    },
+    "es": {
+      "title": "Pipeline cierra el año con tres historias para recordar",
+      "dek": "Dos títulos mundiales y una victoria que Leonardo Fioravanti llevaba años persiguiendo.",
+      "body": [
+        "El 19 de diciembre, la última prueba del circuito mundial, en la costa norte de Oʻahu, dejó una final femenina con algo más que un trofeo en juego. Molly Picklum se impuso a Carissa Moore y encadenó su segundo título mundial. Nunca antes se había decidido el Mundial femenino en Pipeline.",
+        "Gabriel Medina resolvió el suyo antes de la final: al superar a Ethan Ewing en cuartos, el brasileño aseguró su cuarta corona, tras las de 2014, 2018 y 2021.",
+        "El protagonista del último duelo fue Leonardo Fioravanti. Una lesión de espalda en ese mismo pico en 2015 y dos segundos puestos en la prueba dan contexto a su victoria. Empató a 15,10 puntos con Griffin Colapinto, pero ganó por tener la mejor ola individual. El regreso de Pipeline como cierre de temporada dejó un desenlace difícil de olvidar."
+      ]
+    },
+    "pt": {
+      "title": "O fim de época que Pipeline merecia",
+      "dek": "Picklum revalida o título, Medina chega ao quarto e Fioravanti conquista finalmente o Pipe Masters.",
+      "body": [
+        "Pipeline voltou a fechar o circuito mundial e, a 19 de dezembro, deu-nos três histórias para guardar. Molly Picklum venceu Carissa Moore na final da prova havaiana, na costa norte de Oʻahu. A australiana sagrou-se campeã mundial pelo segundo ano consecutivo, na primeira vez que o título feminino foi decidido em Pipeline.",
+        "Nos homens, as contas ficaram feitas nos quartos de final. Gabriel Medina bateu Ethan Ewing e garantiu o seu quarto título mundial, depois dos de 2014, 2018 e 2021.",
+        "Faltava saber quem levaria o troféu da prova. Leonardo Fioravanti, que sofreu uma lesão nas costas em Pipeline em 2015 e já tinha ficado duas vezes em segundo lugar, venceu Griffin Colapinto. Os dois somaram 15,10 pontos, mas a melhor onda individual deu a vitória ao italiano. Vale a pena rever a final: nem todos os grandes momentos de uma época cabem na classificação mundial."
+      ]
+    }
+  }
+}
