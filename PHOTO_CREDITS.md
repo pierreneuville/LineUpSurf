@@ -105,3 +105,14 @@ If new photos cannot be legally re-used and independently traced to an owner, do
 - Asset: `images/ride-the-future-wavepool-2026-licensed-archive.webp`
 - Adaptation: resized/re-encoded as WebP, no crop or scene retouching
 - **Archive warning:** this is a 2025 wavepool photo, **NOT** a Ride The Future 2026 entry or official competition photograph.
+
+## pipe-masters-world-titles-2026
+
+- Photo: an unidentified surfer at Banzai Pipeline, Oʻahu, Hawaiʻi, 2007-01-28.
+- Photographer: Mandolin Davis.
+- Original Flickr: https://www.flickr.com/photos/mandolinn/373088839/
+- Source and license review: https://commons.wikimedia.org/wiki/File:Surfer_at_Banzai_Pipeline,_North_Shore_(Oahu).jpg (Flickr license reviewed 2010-06-04; source checked 2026-12-21).
+- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); WebP distributed under the same license.
+- Asset: `images/pipe-masters-world-titles-2026-licensed-archive.webp`.
+- Changes: proportional resize and WebP re-encoding; no cropping or scene manipulation.
+- Archive qualification: NOT a photograph of the 2026 Pipe Masters or its competitors. All four captions disclose the archive date, credit, license and changes.
