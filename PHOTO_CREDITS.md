@@ -105,3 +105,15 @@ If new photos cannot be legally re-used and independently traced to an owner, do
 - Asset: `images/ride-the-future-wavepool-2026-licensed-archive.webp`
 - Adaptation: resized/re-encoded as WebP, no crop or scene retouching
 - **Archive warning:** this is a 2025 wavepool photo, **NOT** a Ride The Future 2026 entry or official competition photograph.
+
+## nazare-diane-gigantula-2026
+
+- Photograph: spectators watching high waves at Praia do Norte, Nazaré, Portugal (2017-11-18)
+- Photographer: Luis Ascenso
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Original source: https://commons.wikimedia.org/wiki/File:Praia_do_Norte_beach_-_High_waves_-_Nazar%C3%A9_-_Portugal_(27553300758).jpg
+- Flickr: https://www.flickr.com/photos/107521854@N05/27553300758/
+- Flickr license reviewed on Wikimedia Commons on 2018-09-13 by FlickreviewR 2; checked 2026-12-28.
+- Asset: `images/nazare-diane-gigantula-2026-licensed-archive.webp`
+- Adaptation: proportional resize and WebP conversion only; no cropping or watermark removal.
+- Archive qualification: 2017 photograph, NOT Storm Diane, Kalani Lattanzi's ride, or a frame from Gigantula.
